@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Expense Sharing</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="expense-box">
+    <div class="heading">
+        <h1>Expense Sharing</h1>
+        <p>Track and manage shared expenses with your group</p>
+    </div>
+
+    <button class="add-btn">+ Add Expense</button>
+</div>
+
+    <h2 class="summary-title">Summary</h2>
+
+<div class="summary-container">
+    <div class="card blue">
+        <h3>Total Expenses</h3>
+        <p>$1994.25</p>
+    </div>
+
+    <div class="card purple">
+        <h3>Your Share</h3>
+        <p>$522.88</p>
+    </div>
+
+    <div class="card red">
+        <h3>You Owe</h3>
+        <p>$52.25</p>
+    </div>
+
+    <div class="card green">
+        <h3>Owned to You</h3>
+        <p>$82.50</p>
+    </div>
+</div>
+
+<div class="filter-box">
+    <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="   Search expenses..." />
+    </div>
+
+    <div class="filters">
+        <span class="filter-label">
+           <i class="fa-solid fa-sliders"></i>Filter: 
+        </span>
+
+        <button class="chip active">All</button>
+        <button class="chip">Food</button>
+        <button class="chip">Accommodation</button>
+        <button class="chip">Groceries</button>
+        <button class="chip">Entertainment</button>
+        <button class="chip">Transportation</button>
+    </div>
+</div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

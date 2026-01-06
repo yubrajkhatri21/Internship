@@ -1,0 +1,54 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="gTsHmRxxQSR3ERi3vBLh">
+    <mxGraphModel dx="1222" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-12" value="" style="group;align=center;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="324" y="320" width="180" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-10" value="" style="group" vertex="1" connectable="0" parent="s5kyXGygBuPHLwwYMTQ6-12">
+          <mxGeometry y="67.5" width="180" height="472.5" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-2" value="View Expense Details" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-10">
+          <mxGeometry width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-3" value="View Member Share Info" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-10">
+          <mxGeometry y="61.6304347826087" width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-4" value="Hover/Focus Interaction" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-10">
+          <mxGeometry y="123.2608695652174" width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-5" value="Responsive View" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-10">
+          <mxGeometry y="184.37771739130434" width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-6" value="Add Expense" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-10">
+          <mxGeometry y="246.5217391304348" width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-7" value="Edit Expense" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-10">
+          <mxGeometry y="308.15217391304344" width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-8" value="Delete Expense" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-10">
+          <mxGeometry y="369.78260869565224" width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-9" value="Manage Member Shares" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-10">
+          <mxGeometry y="431.41304347826093" width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="s5kyXGygBuPHLwwYMTQ6-12" source="s5kyXGygBuPHLwwYMTQ6-11" target="s5kyXGygBuPHLwwYMTQ6-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="90" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-11" value="View Expense Cards" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="s5kyXGygBuPHLwwYMTQ6-12">
+          <mxGeometry width="180" height="41.08695652173914" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-13" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="430" width="70" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="s5kyXGygBuPHLwwYMTQ6-14" value="User" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="690" y="430" width="80" height="130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
